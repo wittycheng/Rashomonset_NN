@@ -8,8 +8,8 @@ architectures and evaluation tasks.
 ## Set up a development environment
 
 ```bash
-git clone <repository-url> cbm-ensemble
-cd cbm-ensemble
+git clone https://github.com/wittycheng/Rashomonset_NN.git
+cd Rashomonset_NN
 conda create -n cbm-ensemble python=3.11 -y
 conda activate cbm-ensemble
 pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu118

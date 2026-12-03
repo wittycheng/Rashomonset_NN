@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cbm-ensemble"
 version = "1.0.0"
-description = "Diverse, parameter-efficient ensembles of Concept Bottleneck Models (LoRA adapters on a shared backbone)."
+description = "Parameter-efficient construction of the Rashomon slice for concept bottleneck models (LoRA adapters on a shared backbone)."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
